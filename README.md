@@ -43,7 +43,7 @@ This is a resource for both beginners who want to build a strong foundation and 
         *   **Arithmetic**: Standard operations plus the nuances of `++` and `--` prefix/postfix execution order.
         *   **Logical & Comparative**: Boolean logic gates (AND `&&`, OR `||`, NOT `!`) and relationals.
         *   **Bitwise Engineering**: Direct memory manipulation using Bitwise AND `&`, OR `|`, XOR `^`, NOT `~`.
-        *   **Bit Shifting**: Optimizing multiplication/division with Left Shift `<<` and Right Shift `>>` (including the unsigned shift `>>>`).
+        *   **Bit Shifting**: Moving bits with Left Shift `<<` and Right Shift `>>` (including the unsigned shift `>>>`), and how they relate to multiplying/dividing by powers of two.
         *   **Binary Secrets**: Understanding Two's Complement for negative number representation.
 
 ---

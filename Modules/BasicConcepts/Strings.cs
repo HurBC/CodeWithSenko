@@ -43,16 +43,17 @@ public class Strings : Module
         // That's a good question.
 
         // Well, strings currently appear to be primitive because C# and other languages allow us to use them in a simple way, but technically they are not primitive data types.
-        // This is because a variable can only store one value, for example:
+        // This is because the primitive types are simple values that live directly in the variable, for example:
         // - A number (ints or floats/doubles/decimals)
         // - True or false (booleans)
         // - Characters (chars)
 
         // All of these are only one value, but what about a string?
-        // As I mentioned, strings do not contain a single value. You might say, “But it only stores text,” and that's where the confusion lies.
+        // A string is a reference type: the variable holds a reference to an object that contains a sequence of chars, and that sequence is immutable (it can't be changed once created).
+        // You might say, “But it only stores text,” and that's where the confusion lies.
         // A text is made up of a number n of characters.
 
-        // In the case of C#, strings are instances of the class with the same name. This class contains dozens of methods, some attributes, and even constructors.
+        // In the case of C#, strings are instances of the class with the same name. This class contains dozens of methods, some properties, and even constructors.
         // The difference is that C# simplifies the process when creating a string.
 
         // Using the string reserved word
@@ -69,14 +70,15 @@ public class Strings : Module
         // In C, for example, character arrays (char[]) are used.
         // [END OF IMPORTANT]
 
-        // Once we know what Strings are, we can move on to their methods and attributes.
+        // Once we know what Strings are, we can move on to their methods and properties.
 
         /*-----------------------*/
         /* Attributes of Strings */
         /*-----------------------*/
 
-        // Strings have two attributes: their length and an index.
-        // To access these, we must use the name of the variable that contains our string, followed by a period and the name of the attribute.
+        // Strings have a Length property and an indexer (the index).
+        // To access Length, we must use the name of the variable that contains our string, followed by a period and the name of the property.
+        // The indexer works a bit differently, and we will see it in a moment.
         // For example:
 
         String employeeLog = "Employee 003: Senko San from CodeWithSenko account";
@@ -91,7 +93,7 @@ public class Strings : Module
         Console.WriteLine("Log to analize: " + employeeLog);
         Console.WriteLine("Log length: " + logLength);
 
-        // The other attribute of Strings is the index, which allows us to obtain a character from its position in the String.
+        // The other member of Strings we will look at is the index (the indexer), which allows us to obtain a character from its position in the String.
 
         // What do I mean by this?
         // Let's look at the previous example.
@@ -309,7 +311,8 @@ public class Strings : Module
         /*------------*/
 
         // String formatting is a method that allows you to format a base string and inject values into it based on their positions in the list. 
-        // Unlike concatenation or interpolation, string formatting can only be done using the Format method of the String class or the WriteLine method.
+        // Unlike concatenation or interpolation, composite formatting uses numbered placeholders like {0}, and is done with methods such as the Format method of the String class or the WriteLine method.
+        // That said, formatting is not exclusive to them: interpolation can also format values (for example $"{price:C}"), and so can the ToString method (for example price.ToString("C")).
         // How does it work?
         // This method is a little more complex to understand, so let's take it step by step.
 
