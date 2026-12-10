@@ -344,7 +344,7 @@ public class Operators : Module
         // 0 ^ 1 = 1
         // 1 ^ 1 = 0
 
-        System.Console.WriteLine($"Binary resulting from logical XOR {(binaryA | binaryB):b}");
+        System.Console.WriteLine($"Binary resulting from logical XOR {(binaryA ^ binaryB):b}");
 
         /* Shifts operators */
         // The shift operator, as its name suggests, allows bits to be shifted within a value.
