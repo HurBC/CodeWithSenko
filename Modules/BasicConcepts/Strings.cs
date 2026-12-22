@@ -283,7 +283,7 @@ public class Strings : Module
 
         /* Concat method */
         // The Concat method is a method of the String class that allows you to concatenate several Strings into a new String.
-        // This method has 15 different variants, but for now we will focus on its most common use, which is not very common in itself.
+        // This method has 15 different variants in .NET 10 (the number changes between versions), but for now we will focus on its most common use, which is not very common in itself.
 
         String employee004Testimony = String.Concat("Ms ", employee004Name, " confirms the story told by the lady interviewed earlier.");
 
@@ -316,7 +316,7 @@ public class Strings : Module
         // How does it work?
         // This method is a little more complex to understand, so let's take it step by step.
 
-        // The Format method contains 15 different variants. For this occasion, I will discuss the most common one.
+        // The Format method also has 15 different variants in .NET 10. For this occasion, I will discuss the most common one.
 
         // The Format method receives the base string as its first argument, which will be the string into which the new values will be injected.
         // At the moment, all of that is normal.

@@ -261,9 +261,11 @@ public class DataTypes : Module
 
         // For example, the character ‘Y’ takes up much less memory than the text “Yes,” but also, the simple fact that it is a char type saves even more memory, because Strings are a heavier data type, which we will look at in depth later on.
 
-        // Furthermore, comparing them is more tedious, 
-        // since strings are more complex types and require their own methods to compare two of them, one of which is String.Equals, unlike chars, which can be compared using only the comparison operator “==”,
-        // this is because a char is basically an unsigned 16-bit number, so C# can compare it the same way it compares any two numbers.
+        // Furthermore, comparing them is more work.
+        // Both chars and strings can be compared using the comparison operator “==”, but what happens behind the scenes is different.
+        // A char is basically an unsigned 16-bit number, so C# can compare it the same way it compares any two numbers.
+        // With strings, “==” checks that both have the same length and the same characters in each position, so C# may have to go through the whole text.
+        // (And if you need something special, like ignoring uppercase and lowercase, strings have their own methods for that, one of which is String.Equals.)
 
         // For example, we can add numbers to chars.
         // This will print 66
