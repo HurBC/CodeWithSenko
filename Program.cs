@@ -28,8 +28,15 @@ class Program
 
         foreach (Module module in _modules)
         {
+            // You can ask for a whole module (basicconcepts) or for only one of its lessons (strings), so we need to check both.
+            // For that, we create a list with the module first and then all of its lessons.
+            // The “..” takes the elements out of module.Lessons and puts them one by one in the new list, like this:
+            // [BasicConcepts, PrintInConsole, DataTypes, Strings, ...]
+            // And (Module[]) tells C# that the new list is an array of modules.
             foreach (Module candidate in (Module[])[module, .. module.Lessons])
             {
+                // GetType().Name gives us the name of the class, for example “DataTypes”.
+                // We simplify it the same way as the text you wrote, so both can be compared.
                 if (Simplify(candidate.GetType().Name) == requested)
                 {
                     candidate.Execute();
