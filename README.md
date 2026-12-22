@@ -45,6 +45,12 @@ This is a resource for both beginners who want to build a strong foundation and 
         *   **Bitwise Engineering**: Direct memory manipulation using Bitwise AND `&`, OR `|`, XOR `^`, NOT `~`.
         *   **Bit Shifting**: Moving bits with Left Shift `<<` and Right Shift `>>` (including the unsigned shift `>>>`), and how they relate to multiplying/dividing by powers of two.
         *   **Binary Secrets**: Understanding Two's Complement for negative number representation.
+*   **Conditionals**
+    *   *Based on posts: "Operators && Conditionals part 1" (Sep 19, 2023) & "Conditionals part 2" (Sep 22, 2023)*
+    *   How to make your program take decisions:
+        *   **The basics**: `if`, `else if`, `else`, and why their order matters.
+        *   **Shorter versions**: The ternary operator `?:`, nested and single line conditionals.
+        *   **Switch**: `case`, `break`, `default`, and an extra on switch expressions.
 
 ---
 
