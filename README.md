@@ -51,6 +51,18 @@ This is a resource for both beginners who want to build a strong foundation and 
         *   **The basics**: `if`, `else if`, `else`, and why their order matters.
         *   **Shorter versions**: The ternary operator `?:`, nested and single line conditionals.
         *   **Switch**: `case`, `break`, `default`, and an extra on switch expressions.
+*   **Read From Console**
+    *   *Based on post: "Read from console" (Sep 24, 2023)*
+    *   How to give information to your program: `Read()`, `ReadLine()` and `ReadKey()`.
+*   **Loops**
+    *   *Based on posts: "Loops part 1" (Sep 26, 2023) & "Loops part 2" (Sep 28, 2023)*
+    *   `for`, `foreach`, `while` and `do-while`, how to make an infinite loop (and how not to), and `break`/`continue`.
+*   **Guess The Number**
+    *   *Based on post: "Guess the number" (Oct 2, 2023)*
+    *   Our first mini project: a game that uses everything from the previous lessons.
+*   **Methods**
+    *   *Based on posts: "Methods" (Oct 4, 2023) & "More about methods" (Oct 9, 2023)*
+    *   Static, instance, void and return methods, plus parameters, overloading and recursion.
 
 ---
 
@@ -71,7 +83,7 @@ To run the project and see the code in action:
     ```bash
     dotnet run
     ```
-    *This will execute the `BasicConcepts` flow, running through the examples sequentially.*
+    *This will execute the `BasicConcepts` flow, running through the examples sequentially. Some lessons (`ReadFromConsole` and `GuessTheNumber`) will ask you to write something.*
 
 3.  **Run only one lesson** (optional):
     ```bash
