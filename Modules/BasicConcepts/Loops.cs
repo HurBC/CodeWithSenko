@@ -32,11 +32,13 @@ public class Loops : Module
         /* Loops */
         /*-------*/
 
-        // What the fuck is a loop?
+        // What is a loop?
+        // Imagine you want to print the numbers from 0 to 9. You could write ten Console.WriteLine, one for each number.
+        // It works, but what if I now ask you to go up to 1000?
+        // You are not going to write a thousand lines (I hope), and that's what loops are for.
 
-        // Actually 🤓
-        // Loops in C# (and in any programming language) are structures which will repeat a block of code as long as a condition is met.
-        // There are four types of loops:
+        // Loops are structures that repeat a block of code as long as a condition is met.
+        // You will find them in almost any programming language, and in C# there are four types:
         // - for
         // - foreach
         // - while
@@ -129,9 +131,10 @@ public class Loops : Module
         // }
 
         // [EXTRA]
-        // Actually 🤓 the last one is not really infinite.
-        // An int can't go below -2,147,483,648, so after more than two billion “C#” it jumps to 2,147,483,647 and the loop ends.
-        // But I don't think you want to wait for it.
+        // Is the last one really infinite? The truth is, no.
+        // The smallest number that an int can store is -2,147,483,648 (we saw this in the DataTypes lesson).
+        // And what happens if we subtract 1 from it? It goes around to the other end, and becomes 2,147,483,647. This is called overflow.
+        // That number is not less than 10, so the loop ends... after printing “C#” more than two billion times.
         // [EXTRA]
 
         // Declaring the condition as “true”
@@ -159,10 +162,10 @@ public class Loops : Module
         Console.Write('\n');
 
         // You may think that both loops are the same, and if we execute the previous “while” loop and this one, both will execute the same number of times.
-        // So why the fuck do I want to use a do-while loop?
+        // So why would I want to use a do-while loop?
 
-        // Well, as I said, the “do-while” loop executes the code before checking if it meets the condition.
-        // Let's see the following example to make it clearer:
+        // The difference appears when the condition is false from the beginning.
+        // Let's look at an example:
 
         int a = 5, b = 5;
 

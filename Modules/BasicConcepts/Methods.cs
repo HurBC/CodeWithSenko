@@ -27,11 +27,10 @@ namespace CodeWithSenko.Modules.BasicConcepts;
 /// </remarks>
 public class Methods : Module
 {
-    // What the fuck is a method?
-
-    // Actually 🤓
-    // A method is a block of instructions with a name, that can be repeated multiple times without rewriting it.
-    // You have been using them since the first lesson: WriteLine is a method, and so are ReadLine, Replace and Parse.
+    // What is a method?
+    // You have been using them since the first lesson: WriteLine is a method, and so are ReadLine, Replace and TryParse.
+    // A method is a block of instructions with a name, so you can use it as many times as you want without writing it again.
+    // Now it's time to create our own.
 
     // Methods can be classified according to their declaration and return type.
     // By declaration:
@@ -161,8 +160,6 @@ public class Methods : Module
     /* Recursive methods */
     /*-------------------*/
 
-    // In the post, this part was only the title, so here is the explanation I owed you.
-
     // A recursive method is a method that calls itself.
     // It sounds strange, but it is like a loop: the method repeats itself until a condition tells it to stop.
     // That condition is called the “base case”, and it is the most important part.
@@ -256,7 +253,7 @@ public class Methods : Module
         Console.WriteLine("The factorial of 5 is: " + Factorial(5));
 
         // [EXTRA]
-        // In the post I said that there must never be methods inside other methods, but that's not completely true.
+        // At the beginning I said that methods are declared outside the other methods, but there is an exception.
         // C# has local functions, which are methods that only exist inside another method:
         int Multiply(int a, int b)
         {

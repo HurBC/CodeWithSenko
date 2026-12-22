@@ -21,7 +21,7 @@ public class GuessTheNumber : Module
         /* Guess the number */
         /*------------------*/
 
-        // Hello everyone, today we are going to create a number guessing game.
+        // So far we have seen each topic separately, so it's time to put them together in our first mini project: a number guessing game.
         // The program thinks of a number, and you have to guess it.
         // Let's get started!!!
 
