@@ -52,25 +52,25 @@ public class DataTypes : Module
         // This can be done as follows:
         int y;
 
-        // In the previous example, we are declaring a variable that has a type (int) but has not been assigned any value yet.
+        // In the previous example, we are generating a variable that points to a space in memory that is currently empty and has no value
         // The variable is declared but not initialized.
-        // It does not contain a usable value yet, and the compiler will not let you read it until you have assigned something to it.
+        // It does not contain a usable value yet.
         // For assign a value we need to use the assignation operator "="
         y = 10;
 
-        // But what if I don't want to write the type myself?
-        // Well, in that case, you can use the reserved word “var”
+        // But what if I don't want to write what type the variable will be?
+        // For example, when the type has a very long name or the value already makes it obvious, how do I declare a variable?
+        // Well, in that specific case, you can always use the reserved word “var”
 
-        // This creates an implicitly typed variable.
-        // With “var,” the compiler infers the type from the value you assign, at compile time. Here, "Hello" is a string, so z is a string.
-        // The variable is NOT typeless: once the compiler decides its type, it stays that way, just as if you had written it yourself.
-        // That is why you must assign an initial value: without one, there is nothing to infer the type from.
+        // This create a implicit variable
+        // This generates a variable without writing its data type (C# takes it from the value, so here z is a string), but this in turn limits you to having to assign an initial value.
         var z = "Hello";
 
         // This will throw a compilation error
         // var z;
         // Why does this happen with implicit variables?
-        // Well, this happens because, with no value to look at, the compiler cannot work out which type z should have.
+        // Well, this happens because when we define the data type, we tell C# what we are going to store in that variable.
+        // When using “var,” C# does not know which data type to use until it sees the type of value we are storing.
 
         /************/
         /* Integers */
@@ -202,9 +202,8 @@ public class DataTypes : Module
 
         // What are Booleans?
         // Boolean values are those types that can only have two possible values, true or false.
-        // These are the most primitive type of value of all, as they only represent true or false.
-        // (Unlike in some other languages, in C# a bool is not a number: you can't use 1 or 0 in place of true or false.)
-        // In addition to being very light, using only 1 byte in memory.
+        // These are the most primitive type of value of all, as they only represent a 1 or a 0, with 1 being true and 0 being false (but in C# you can't write 1 or 0 instead of true or false).
+        // In addition to being one of the lightest of all, using only 1 byte in memory.
 
         // To declare these values, you must use the reserved word bool and assign it one of the possible values “true” or “false.”
         bool isHL3ComingOutThisYear = false;
@@ -249,8 +248,7 @@ public class DataTypes : Module
 
         // C# characters, as simple as they may seem, are not so simple, because without them, strings would not exist.
         // But what sets them apart from other languages?
-        // C# characters weigh 2 bytes in memory (16 bits) and store one UTF-16 code unit, due to Unicode's greater capacity than ASCII to represent special characters.
-        // (Some very special characters, like many emojis, need two chars to be represented.)
+        // C# characters weigh 2 bytes in memory and store Unicode characters (some, like many emojis, need two chars), due to Unicode's greater capacity than ASCII to represent special characters.
 
         // You may be wondering, “Why would I want to save only one character?”
 
@@ -261,11 +259,9 @@ public class DataTypes : Module
 
         // For example, the character ‘Y’ takes up much less memory than the text “Yes,” but also, the simple fact that it is a char type saves even more memory, because Strings are a heavier data type, which we will look at in depth later on.
 
-        // Furthermore, comparing them is more work.
-        // Both chars and strings can be compared using the comparison operator “==”, but what happens behind the scenes is different.
-        // A char is basically an unsigned 16-bit number, so C# can compare it the same way it compares any two numbers.
-        // With strings, “==” checks that both have the same length and the same characters in each position, so C# may have to go through the whole text.
-        // (And if you need something special, like ignoring uppercase and lowercase, strings have their own methods for that, one of which is String.Equals.)
+        // Furthermore, comparing them is more tedious, 
+        // since strings are more complex types and C# has to compare them character by character, even when you use the comparison operator “==” (they also have their own methods to compare two of them, one of which is String.Equals), unlike chars,
+        // this is because a char is basically a 16-bit number, so C# can compare it as if it were two numbers.
 
         // For example, we can add numbers to chars.
         // This will print 66

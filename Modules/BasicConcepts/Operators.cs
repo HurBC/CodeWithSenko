@@ -118,8 +118,7 @@ public class Operators : Module
         // While the operator “<<” only shifts the bit to the left
         // In other words, a 0 is added to the beginning of 101,
         // leaving it as 1010.
-        // Nowadays you don't need to do this by hand: modern CPUs multiply very fast, and the compiler/JIT already turns a multiplication by a power of two into a shift when that is worthwhile.
-        // So we write “*” because it is much clearer to read.
+        // But don't worry, C# already does this for you when it is worth it, so you can keep using “*”.
         // [EXTRA]
 
         /* Division operator */
@@ -162,7 +161,6 @@ public class Operators : Module
         // Why does this happen?
         // Well, the C# compiler reads instructions from left to right, so when it reads the first examples, what it does is print the value of the variable and then increment/decrement it.
         // Whereas in the second case, the compiler first increments/decrements and then prints the value.
-        // In other words, x++ returns the previous value of x, while ++x returns the new one.
         // It may be a small thing, but it can still cause some critical errors in a C# program.
 
         /*-------------------*/
