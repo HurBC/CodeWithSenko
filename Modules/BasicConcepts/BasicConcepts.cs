@@ -9,11 +9,11 @@ namespace CodeWithSenko.Modules.BasicConcepts;
 ///     <item><description>Data Types</description></item>
 ///     <item><description>Strings</description></item>
 ///     <item><description>Operators</description></item>
-///     <item><description>Conditionals (coming soon)</description></item>
-///     <item><description>Read From Console (coming soon)</description></item>
-///     <item><description>Loops (coming soon)</description></item>
-///     <item><description>Guess the Number (coming soon)</description></item>
-///     <item><description>Methods (coming soon)</description></item>
+///     <item><description>Conditionals</description></item>
+///     <item><description>Read From Console</description></item>
+///     <item><description>Loops</description></item>
+///     <item><description>Guess the Number</description></item>
+///     <item><description>Methods</description></item>
 /// </list>
 /// </summary>
 public partial class BasicConcepts : Module
@@ -24,6 +24,11 @@ public partial class BasicConcepts : Module
         new DataTypes(),
         new Strings(),
         new Operators(),
+        new Conditionals(),
+        new ReadFromConsole(),
+        new Loops(),
+        new GuessTheNumber(),
+        new Methods(),
     ];
 
     protected override void ModuleBody()
