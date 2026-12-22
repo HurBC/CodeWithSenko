@@ -219,7 +219,7 @@ public class Strings : Module
         /*----------*/
 
         // The Contains method verifies that a String or char is present within the main String and then returns a boolean.
-        // This method has six variants, of which we will only look at two.
+        // This method has four variants in .NET 10, of which we will only look at two.
         // - Contains(string value)
         // - Contains(char value)
 
