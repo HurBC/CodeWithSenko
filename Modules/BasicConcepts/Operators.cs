@@ -1,6 +1,6 @@
 using System;
 
-namespace CodeWithSenko.Module.BasicConcepts;
+namespace CodeWithSenko.Modules.BasicConcepts;
 
 /// <summary>
 /// This module provides a comprehensive guide to C# operators, expanding on the concepts from the instagram post "Operators && Conditionals part 1" uploaded on September 19, 2023.
@@ -610,6 +610,5 @@ public class Operators : Module
     {
         ModuleName("Operators");
         IsSubModule(true);
-        Execute();
     }
 }

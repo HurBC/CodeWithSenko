@@ -1,6 +1,6 @@
 using System;
 
-namespace CodeWithSenko.Module.BasicConcepts;
+namespace CodeWithSenko.Modules.BasicConcepts;
 
 /// <summary>
 /// This method contains a more detailed version of the posts:
@@ -378,7 +378,6 @@ public class Strings : Module
     {
         ModuleName("Strings");
         IsSubModule(true);
-        Execute();
     }
 
     private object[] _objects = [];
