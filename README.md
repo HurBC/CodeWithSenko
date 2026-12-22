@@ -29,7 +29,7 @@ This is a resource for both beginners who want to build a strong foundation and 
     *   *Based on post: "Data Types" (Sep 16, 2023)*
     *   Explores the primitive building blocks of C#:
         *   **Integrals**: From 8-bit `byte`/`sbyte` to 64-bit `long`/`ulong`.
-        *   **Floating Point**: The precision differences between `float` (6-9 digits), `double` (15-16 digits), and `decimal` (28-29 digits).
+        *   **Floating Point**: The precision differences between `float` (6-9 significant digits), `double` (15-17), and `decimal` (28-29).
         *   **Booleans & Chars**: Logic flags and Unicode character storage.
 *   **Strings**
     *   *Based on posts: "The Truth Behind Strings" (Nov 13, 2023) & "Strings 2" (Nov 15, 2023)*
@@ -43,7 +43,7 @@ This is a resource for both beginners who want to build a strong foundation and 
         *   **Arithmetic**: Standard operations plus the nuances of `++` and `--` prefix/postfix execution order.
         *   **Logical & Comparative**: Boolean logic gates (AND `&&`, OR `||`, NOT `!`) and relationals.
         *   **Bitwise Engineering**: Direct memory manipulation using Bitwise AND `&`, OR `|`, XOR `^`, NOT `~`.
-        *   **Bit Shifting**: Optimizing multiplication/division with Left Shift `<<` and Right Shift `>>` (including the unsigned shift `>>>`).
+        *   **Bit Shifting**: Moving bits with Left Shift `<<` and Right Shift `>>` (including the unsigned shift `>>>`), and how they relate to multiplying/dividing by powers of two.
         *   **Binary Secrets**: Understanding Two's Complement for negative number representation.
 
 ---
@@ -52,14 +52,16 @@ This is a resource for both beginners who want to build a strong foundation and 
 
 To run the project and see the code in action:
 
+0.  **Requirements**: the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (the project targets `net10.0`). You can check your version with `dotnet --version`.
+
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/YourUsername/CodeWithSenko.git
+    git clone https://github.com/HurBC/CodeWithSenko.git
     cd CodeWithSenko
     ```
 
 2.  **Run the project**:
-    The project is a standard .NET Console Application.
+    From the repository root (where `CodeWithSenko.csproj` is), run:
     ```bash
     dotnet run
     ```
@@ -86,3 +88,9 @@ public abstract class Module
     public void Execute() { ... }
 }
 ```
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).

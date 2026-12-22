@@ -7,11 +7,13 @@ namespace CodeWithSenko.Module.BasicConcepts;
 /// <list type="bullet">
 ///     <item><description>Print in Console</description></item>
 ///     <item><description>Data Types</description></item>
-///     <item><description>Operators &amp; Conditionals (Part 1 &amp; Part 2)</description></item>
-///     <item><description>Read From Console</description></item>
-///     <item><description>Loops (Part 1 &amp; Part 2)</description></item>
-///     <item><description>Guess the Number</description></item>
-///     <item><description>Methods (Part 1 &amp; Part 2)</description></item>
+///     <item><description>Strings</description></item>
+///     <item><description>Operators</description></item>
+///     <item><description>Conditionals (coming soon)</description></item>
+///     <item><description>Read From Console (coming soon)</description></item>
+///     <item><description>Loops (coming soon)</description></item>
+///     <item><description>Guess the Number (coming soon)</description></item>
+///     <item><description>Methods (coming soon)</description></item>
 /// </list>
 /// </summary>
 public partial class BasicConcepts : Module

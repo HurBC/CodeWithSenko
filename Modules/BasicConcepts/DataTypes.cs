@@ -58,20 +58,19 @@ public class DataTypes : Module
         // For assign a value we need to use the assignation operator "="
         y = 10;
 
-        // But what if I don't know what type the variable will be?
-        // For example, when I receive an external value and don't know what it might return, how do I declare a variable?
+        // But what if I don't want to write what type the variable will be?
+        // For example, when the type has a very long name or the value already makes it obvious, how do I declare a variable?
         // Well, in that specific case, you can always use the reserved word “var”
 
-        // This create a implicit variable without a data
-        // This generates a variable without a specific data type, but this in turn limits you to having to assign an initial value.
+        // This create a implicit variable
+        // This generates a variable without writing its data type (C# takes it from the value, so here z is a string), but this in turn limits you to having to assign an initial value.
         var z = "Hello";
 
         // This will throw a compilation error
         // var z;
         // Why does this happen with implicit variables?
-        // Well, this happens because when we define the data type, we tell C# how much memory space to reserve for that variable.
-        // Each data type uses a different amount of memory space.
-        // When using “var,” C# does not know how much space to reserve until it sees the type of value we are storing.
+        // Well, this happens because when we define the data type, we tell C# what we are going to store in that variable.
+        // When using “var,” C# does not know which data type to use until it sees the type of value we are storing.
 
         /************/
         /* Integers */
@@ -147,7 +146,7 @@ public class DataTypes : Module
         // Decimals
 
         /* Floats */
-        // Floats are numbers that have an approximate precision of 6 to 9 decimal places.
+        // Floats are numbers that have an approximate precision of 6 to 9 significant digits.
         // But what do you mean by “approximately”?
 
         // when we say that float or double numbers have an approximate precision, it is because when these numbers are saved, they are converted to binary using some unusual algorithms.
@@ -172,7 +171,7 @@ public class DataTypes : Module
 
         /* Doubles */
         // Doubles are similar to floats, but with the difference that they are 64-bit numbers and also have greater precision than floats.
-        // Unlike floats, doubles have a precision of 15 to 16 digits.
+        // Unlike floats, doubles have a precision of 15 to 17 significant digits.
         // For this reason, its numerical range is approximately ±5.0×10^-324 to ±1.7×10^308
 
         // To declare these, we use the reserved word double and assign the value in the normal way.
@@ -181,7 +180,7 @@ public class DataTypes : Module
         /* Decimals */
         // Unlike their two siblings, decimals are extremely precise numbers.
         // This is because, unlike the others, they store their numbers in base 10, while floats and doubles use binary.
-        // This difference can give decimals much greater precision, from 28 to 29 digits.
+        // This difference can give decimals much greater precision, from 28 to 29 significant digits.
         // But this comes at a cost.
         // Decimals are the heaviest numeric data type of all, because they are 128-bit numbers, and it is better to use them for very specific cases in which very good precision is required.
         // Decimals have a numerical range of approximately ±1.0×10^-28 to ±7.9×10^28.
@@ -195,7 +194,7 @@ public class DataTypes : Module
         // For example, if we wanted to represent the largest number that each one can store, we could do the following:
         float biggestFloatNumber = 3.4e38f; // == 3.4×10^38
         double biggestDoubleNumber = 1.7e308; // == 1.7×10^308
-        decimal biggestDecimalNumber = 7.8e28m; // == 7.9×10^28
+        decimal biggestDecimalNumber = 7.9e28m; // == 7.9×10^28
 
         /************/
         /* Booleans */
@@ -203,8 +202,8 @@ public class DataTypes : Module
 
         // What are Booleans?
         // Boolean values are those types that can only have two possible values, true or false.
-        // These are the most primitive type of value of all, as they only represent a 1 or a 0, with 1 being true and 0 being false.
-        // In addition to being the lightest of all, using only 1 byte in memory.
+        // These are the most primitive type of value of all, as they only represent a 1 or a 0, with 1 being true and 0 being false (but in C# you can't write 1 or 0 instead of true or false).
+        // In addition to being one of the lightest of all, using only 1 byte in memory.
 
         // To declare these values, you must use the reserved word bool and assign it one of the possible values “true” or “false.”
         bool isHL3ComingOutThisYear = false;
@@ -249,7 +248,7 @@ public class DataTypes : Module
 
         // C# characters, as simple as they may seem, are not so simple, because without them, strings would not exist.
         // But what sets them apart from other languages?
-        // C# characters weigh 2 bytes in memory and store Unicode characters, due to Unicode's greater capacity than ASCII to represent special characters.
+        // C# characters weigh 2 bytes in memory and store Unicode characters (some, like many emojis, need two chars), due to Unicode's greater capacity than ASCII to represent special characters.
 
         // You may be wondering, “Why would I want to save only one character?”
 
@@ -261,7 +260,7 @@ public class DataTypes : Module
         // For example, the character ‘Y’ takes up much less memory than the text “Yes,” but also, the simple fact that it is a char type saves even more memory, because Strings are a heavier data type, which we will look at in depth later on.
 
         // Furthermore, comparing them is more tedious, 
-        // since strings are more complex types and require their own methods to compare two of them, one of which is String.Equals, unlike chars, which can be compared using only the comparison operator “==”,
+        // since strings are more complex types and C# has to compare them character by character, even when you use the comparison operator “==” (they also have their own methods to compare two of them, one of which is String.Equals), unlike chars,
         // this is because a char is basically a 16-bit number, so C# can compare it as if it were two numbers.
 
         // For example, we can add numbers to chars.

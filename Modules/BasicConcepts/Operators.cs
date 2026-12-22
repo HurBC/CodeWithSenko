@@ -50,7 +50,7 @@ public class Operators : Module
         Console.WriteLine($"The sum between {x} and {y} is: {z}");
 
         // Although it may seem simple, the addition operator allows you to do many more things.
-        // It allows you to concatenate strings (see the Strings file in "Examples/BasicConcepts/Strings.cs line 246") and also join delegates (This will be explained in future).
+        // It allows you to concatenate strings (see the “Concatenation” section of the Strings lesson, in Modules/BasicConcepts/Strings.cs) and also join delegates (This will be explained in future).
 
         /* Substract operator */
         int nx = 1, ny = -2;
@@ -118,6 +118,7 @@ public class Operators : Module
         // While the operator “<<” only shifts the bit to the left
         // In other words, a 0 is added to the beginning of 101,
         // leaving it as 1010.
+        // But don't worry, C# already does this for you when it is worth it, so you can keep using “*”.
         // [EXTRA]
 
         /* Division operator */
@@ -137,7 +138,7 @@ public class Operators : Module
         Console.WriteLine($"The remainder of {mox} divided by {moy} is {moz}");
 
         /* Increment and Decrement */
-        // The “+” and “-” operators can also be used to increase/decrease a number when placed next to the value.
+        // The “++” and “--” operators can also be used to increase/decrease a number by 1 when placed next to the value.
 
         int incrementX = 5;
         incrementX++;
@@ -231,7 +232,7 @@ public class Operators : Module
 
         /* Greater than and less than */
         // The “<” and “>” operators allow us to compare sizes and determine whether A is greater than B or vice versa.
-        // A example of this is in Examples/BasicConcepts/DataTypes.cs line 232
+        // An example of this is in the “Booleans” section of the DataTypes lesson, in Modules/BasicConcepts/DataTypes.cs
 
         // Examples:
         String name = "Senko";
@@ -295,7 +296,7 @@ public class Operators : Module
 
         // If you run this code, you will see that the values 2 and -3 are printed.
         // Why does this happen?
-        // If you recall, we previously discussed how negative numbers work (if you haven't read it, go to the extra section on Negative Numbers, lines 64 to 88).
+        // If you recall, we previously discussed how negative numbers work (if you haven't read it, go to the [EXTRA] section on negative numbers, in the Substract operator section at the beginning of this lesson).
         // When using the “~” operator, we perform part of the conversion from a positive number to a negative number. 
         // If we add 1 to our resulting number, we will get negative 2.
 
@@ -344,7 +345,7 @@ public class Operators : Module
         // 0 ^ 1 = 1
         // 1 ^ 1 = 0
 
-        System.Console.WriteLine($"Binary resulting from logical XOR {(binaryA | binaryB):b}");
+        System.Console.WriteLine($"Binary resulting from logical XOR {(binaryA ^ binaryB):b}");
 
         /* Shifts operators */
         // The shift operator, as its name suggests, allows bits to be shifted within a value.
@@ -362,7 +363,7 @@ public class Operators : Module
 
         // If you run the code, you may not understand what is happening here.
 
-        // Let's take it step by step. First, we need to know how binary numbers work (if you already know how they work, skip this part. line 385).
+        // Let's take it step by step. First, we need to know how binary numbers work (if you already know how they work, skip this part until the paragraph about shifting the bits).
         // Binary numbers are a representation of numbers that only contain two possible digits: 0 and 1.
         // So how do you convert a binary number to a decimal number?
         // In that case, we have to count the positions of the 1s.
@@ -412,7 +413,7 @@ public class Operators : Module
 
         // Let's take it one step at a time.
         // The first results are the binary representation of our number (-2 in this case).
-        // [NOTE] If you are curious about negative numbers in binary, you can read the [EXTRA] tag on line 64.
+        // [NOTE] If you are curious about negative numbers in binary, you can read the [EXTRA] section on negative numbers in the Substract operator section.
 
         // The second result is our number with one bit shifted to the right, and this is where the difference between the two operators lies.
         // The “>>” operator respects the sign of the number, so when shifting the bits to the right, it adds a 1 at the beginning to maintain the negative sign.
@@ -553,7 +554,7 @@ public class Operators : Module
         // And the answer is no.
         // For that, we can use the “&=” operator as follows:
 
-        senkoStatus &= (byte)~working; // Cast to byte, the reason is explaned in the lines 408 and 409
+        senkoStatus &= (byte)~working; // Cast to byte, the reason is explained in the [NOTE] about bitwise operators converting to int, in the Unsigned shift operator section
 
         // Let's take this step by step:
         // senkoStatus -> 10010

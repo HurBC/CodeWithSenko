@@ -43,7 +43,7 @@ public class Strings : Module
         // That's a good question.
 
         // Well, strings currently appear to be primitive because C# and other languages allow us to use them in a simple way, but technically they are not primitive data types.
-        // This is because a variable can only store one value, for example:
+        // This is because a primitive variable can only store one value, for example:
         // - A number (ints or floats/doubles/decimals)
         // - True or false (booleans)
         // - Characters (chars)
@@ -75,8 +75,8 @@ public class Strings : Module
         /* Attributes of Strings */
         /*-----------------------*/
 
-        // Strings have two attributes: their length and an index.
-        // To access these, we must use the name of the variable that contains our string, followed by a period and the name of the attribute.
+        // Strings have two attributes (in C# they are called properties): their length and an index.
+        // To access the length, we must use the name of the variable that contains our string, followed by a period and the name of the attribute.
         // For example:
 
         String employeeLog = "Employee 003: Senko San from CodeWithSenko account";
@@ -217,7 +217,7 @@ public class Strings : Module
         /*----------*/
 
         // The Contains method verifies that a String or char is present within the main String and then returns a boolean.
-        // This method has six variants, of which we will only look at two.
+        // This method has four variants in .NET 10, of which we will only look at two.
         // - Contains(string value)
         // - Contains(char value)
 
@@ -281,7 +281,7 @@ public class Strings : Module
 
         /* Concat method */
         // The Concat method is a method of the String class that allows you to concatenate several Strings into a new String.
-        // This method has 15 different variants, but for now we will focus on its most common use, which is not very common in itself.
+        // This method has 15 different variants in .NET 10, but for now we will focus on its most common use, which is not very common in itself.
 
         String employee004Testimony = String.Concat("Ms ", employee004Name, " confirms the story told by the lady interviewed earlier.");
 
@@ -309,11 +309,11 @@ public class Strings : Module
         /*------------*/
 
         // String formatting is a method that allows you to format a base string and inject values into it based on their positions in the list. 
-        // Unlike concatenation or interpolation, string formatting can only be done using the Format method of the String class or the WriteLine method.
+        // Unlike concatenation or interpolation, this type of string formatting is done using methods like the Format method of the String class or the WriteLine method.
         // How does it work?
         // This method is a little more complex to understand, so let's take it step by step.
 
-        // The Format method contains 15 different variants. For this occasion, I will discuss the most common one.
+        // The Format method contains 15 different variants in .NET 10. For this occasion, I will discuss the most common one.
 
         // The Format method receives the base string as its first argument, which will be the string into which the new values will be injected.
         // At the moment, all of that is normal.
