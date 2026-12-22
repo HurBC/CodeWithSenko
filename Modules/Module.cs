@@ -1,9 +1,12 @@
 using System;
 
-namespace CodeWithSenko.Module;
+namespace CodeWithSenko.Modules;
 
 public abstract class Module
 {
+    // The lessons inside this module. A lesson has none, so by default the list is empty.
+    public virtual Module[] Lessons => [];
+
     protected abstract void ModuleBody();
 
     protected void ModuleName(String name)

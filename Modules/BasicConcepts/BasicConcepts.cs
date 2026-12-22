@@ -1,6 +1,6 @@
 using System;
 
-namespace CodeWithSenko.Module.BasicConcepts;
+namespace CodeWithSenko.Modules.BasicConcepts;
 
 /// <summary>
 /// Contains the content of the first CodeWithSenko posts, covering the following topics:
@@ -18,17 +18,24 @@ namespace CodeWithSenko.Module.BasicConcepts;
 /// </summary>
 public partial class BasicConcepts : Module
 {
+    public override Module[] Lessons { get; } =
+    [
+        new PrintInConsole(),
+        new DataTypes(),
+        new Strings(),
+        new Operators(),
+    ];
+
     protected override void ModuleBody()
     {
-        new PrintInConsole();
-        new DataTypes();
-        new Strings();
-        new Operators();
+        foreach (Module lesson in Lessons)
+        {
+            lesson.Execute();
+        }
     }
 
     public BasicConcepts()
     {
         ModuleName("Basic Concepts");
-        Execute();
     }
 }

@@ -67,6 +67,12 @@ To run the project and see the code in action:
     ```
     *This will execute the `BasicConcepts` flow, running through the examples sequentially.*
 
+3.  **Run only one lesson** (optional):
+    ```bash
+    dotnet run -- strings
+    ```
+    *You can write the name as `DataTypes`, `data-types` or `data types`. If the lesson doesn't exist, you will see the list of the available ones.*
+
 ---
 
 ## 🏗️ Internal Architecture
@@ -80,10 +86,12 @@ Located in `Modules/Module.cs`, this is the abstract base class for all lessons.
 1.  **Configuration**: Uses `ModuleName(string)` and `IsSubModule(bool)` to set up metadata.
 2.  **Execution Flow**: The `public void Execute()` method handles the UI formatting (headers, separators) and then invokes the logic.
 3.  **Encapsulation**: The actual lesson code resides in the `protected override void ModuleBody()` method, isolating the logic from the execution harness.
+4.  **Lessons**: A module that groups lessons (like `BasicConcepts`) lists them in `Lessons`. Creating a lesson doesn't run it, you need to call `Execute()`: `new Strings().Execute()`.
 
 ```csharp
 public abstract class Module
 {
+    public virtual Module[] Lessons => [];
     protected abstract void ModuleBody();
     public void Execute() { ... }
 }

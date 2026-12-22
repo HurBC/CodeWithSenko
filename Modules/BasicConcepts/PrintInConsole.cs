@@ -1,6 +1,6 @@
 using System;
 
-namespace CodeWithSenko.Module.BasicConcepts;
+namespace CodeWithSenko.Modules.BasicConcepts;
 
 /// <summary>
 /// This class contains a more detailed version of the post “Print in console” uploaded on September 16, 2023.
@@ -76,6 +76,5 @@ public class PrintInConsole : Module
     {
         ModuleName("Print In Console");
         IsSubModule(true);
-        Execute();
     }
 }

@@ -1,6 +1,6 @@
 using System;
 
-namespace CodeWithSenko.Module.BasicConcepts;
+namespace CodeWithSenko.Modules.BasicConcepts;
 
 /// <summary>
 /// This method contains a more detailed version of the post “Data Types” uploaded on September 16, 2023.
@@ -332,7 +332,6 @@ public class DataTypes : Module
     {
         ModuleName("Data Types");
         IsSubModule(true);
-        Execute();
     }
 
     private object[] _objects = [];
